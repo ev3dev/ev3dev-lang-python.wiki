@@ -29,6 +29,6 @@ debsign pbuilder-ev3dev/raspbian/jessie-armhf/python-ev3dev_1.0.0_armhf.changes
 
 Upload the packages:
 ```sh
-dput ev3dev-rpi pbuilder-ev3dev/raspbian/jessie-armhf/python-ev3dev_0.8.1_armhf.changes
-dput ev3dev-deb pbuilder-ev3dev/debian/jessie-amd64/python-ev3dev_0.8.1_amd64.changes
+dput ev3dev-deb pbuilder-ev3dev/debian/jessie-amd64/python-ev3dev_1.0.0_amd64.changes
+dput ev3dev-rpi pbuilder-ev3dev/raspbian/jessie-armhf/python-ev3dev_1.0.0_armhf.changes
 ```
