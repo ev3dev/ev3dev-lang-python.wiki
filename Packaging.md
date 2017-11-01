@@ -32,3 +32,9 @@ Upload the packages:
 dput ev3dev-deb pbuilder-ev3dev/debian/jessie-amd64/python-ev3dev_1.0.0_amd64.changes
 dput ev3dev-rpi pbuilder-ev3dev/raspbian/jessie-armhf/python-ev3dev_1.0.0_armhf.changes
 ```
+
+### Note:
+
+> Ubuntu has finally updated debian-distro-info to the correct codenames for stable/testing since the release of stretch last February, so I [@dlech] have finally updated the ev3dev package archive accordingly.
+
+> Effective immediately, if you need to upload a package to "jessie" please use "oldstable" in the changelog. If you need to upload to "stretch", please use "stable" in the changelog. ("testing" will now upload to "buster").
